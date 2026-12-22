@@ -18,7 +18,7 @@ const TAG_COLORS: Record<string, string> = {
 
 function Eyebrow({ children }: { children: string }) {
   return (
-    <span className="font-mono text-[10px] tracking-[0.25em] text-fg-muted uppercase">
+    <span className="font-mono text-xs tracking-[0.14em] text-fg-muted uppercase">
       {children}
     </span>
   );
@@ -50,7 +50,7 @@ export default function BlogPage() {
               >
                 {t.blog.title1}
                 <br />
-                <span className="text-fg/40">{t.blog.title2}</span>
+                <span className="text-fg/60">{t.blog.title2}</span>
               </motion.h1>
               <motion.p
                 animate={{ y: 0, opacity: 1 }}
@@ -61,7 +61,7 @@ export default function BlogPage() {
                 {t.blog.subtitle}
               </motion.p>
             </div>
-            <div className="relative flex items-center justify-center overflow-hidden p-8 md:p-16">
+            <div className="hero-art relative flex items-center justify-center overflow-hidden p-8 md:p-16">
               <PixelMosaic
                 cell={28}
                 cols={12}
@@ -95,7 +95,7 @@ export default function BlogPage() {
                         >
                           {t.blog.tags[post.tag] ?? post.tag}
                         </span>
-                        <span className="font-mono text-xs text-fg/40">
+                        <span className="font-mono text-xs text-fg-muted">
                           {new Date(post.date).toLocaleDateString(
                             lang === "fr" ? "fr-FR" : "en-US",
                             { day: "numeric", month: "long", year: "numeric" },

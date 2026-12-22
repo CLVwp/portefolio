@@ -14,8 +14,8 @@ export const EXPERIENCES: Experience[] = [
     period: "2026",
     duration: { fr: "6 mois", en: "6 months" },
     desc: {
-      fr: "Stage à la croisée de l'IIoT, des produits connectés et de l'intelligence artificielle.",
-      en: "Internship at the intersection of Industrial IoT, connected products and artificial intelligence.",
+      fr: "J’ai intégré à un jumeau numérique industriel un simulateur temps réel piloté par des agents IA et un outil d’audit vidéo.",
+      en: "I integrated an AI-controlled real-time simulator and a video audit tool into an industrial digital twin.",
     },
     details: {
       fr: "Réalisation d'un benchmark du marché IIoT (plateformes industrielles majeures, tendances technologiques, positionnement) et d'une étude de marché sur l'IA appliquée à l'IoT et l'IIoT : IA, IA générative et cas d'usage de l'IA agentique en environnement industriel.\n\nContribution à des preuves de concept pour de grands clients industriels (constructeur automobile majeur, motoriste aéronautique) : jumeaux numériques temps réel, supervision multi-sites et agents IA.\n\nPrototypes intégrés à la plateforme de jumeau numérique de l'équipe : simulateur temps réel piloté par agents LLM (interaction, contrôle, création), outil d'audit vidéo (STT local avec Silero, agents d'ontologie ; LLM servis côté serveur via Google Vertex, modèles Anthropic), chaîne de livraison pilotée par agents (Claude Code).",
@@ -32,8 +32,8 @@ export const EXPERIENCES: Experience[] = [
     },
     period: "2025–2026",
     desc: {
-      fr: "Direction du SI de la junior-entreprise d'ECE Paris.",
-      en: "Led the IS of ECE Paris' junior enterprise.",
+      fr: "J’ai dirigé une équipe de trois personnes, refondu l’infrastructure et développé un ERP et un CRM internes.",
+      en: "I led a team of three, rebuilt the IT infrastructure and developed in-house ERP and CRM software.",
     },
     details: {
       fr: "Direction d'une équipe de 3 et supervision des projets de développement logiciel internes ainsi que des offres de services digitales pour les clients. Gestion de la stratégie du système d'information, de la conformité RGPD et de la livraison des projets en méthodes Agile.\n\nRefonte de l'infrastructure IT : mise en place de serveurs, pipeline de développement et de déploiement (VPS, GitHub, déploiement continu), gestion du DNS, et développement d'un ERP & CRM interne.",
@@ -51,8 +51,8 @@ export const EXPERIENCES: Experience[] = [
     period: "2024",
     duration: { fr: "2 mois", en: "2 months" },
     desc: {
-      fr: "Immersion d'un mois au sein de la direction de la sûreté nucléaire.",
-      en: "One-month immersion within the nuclear security and safety directorate.",
+      fr: "Deux mois à la direction de la sûreté nucléaire, dont sept jours dans l’équipe cybersécurité S3i.",
+      en: "Two months at the Nuclear Security and Safety Directorate, including seven days with the S3i cybersecurity team.",
     },
     details: {
       fr: "Immersion de 7 jours dans l'équipe S3i cybersécurité : rédaction de rapports d'incidents, exposition au pentesting, gestion de crise. Le reste du temps partagé entre sécurité physique, sécurité économique et renseignement.",

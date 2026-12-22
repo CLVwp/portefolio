@@ -12,7 +12,7 @@ const EASE = [0.32, 0.72, 0, 1] as const;
 
 function Eyebrow({ children }: { children: string }) {
   return (
-    <span className="font-mono text-[10px] tracking-[0.25em] text-fg-muted uppercase">
+    <span className="font-mono text-xs tracking-[0.14em] text-fg-muted uppercase">
       {children}
     </span>
   );
@@ -45,7 +45,7 @@ export default function ProjectsPage() {
               >
                 {t.projects.title1}
                 <br />
-                <span className="text-fg/40">{t.projects.title2}</span>
+                <span className="text-fg/60">{t.projects.title2}</span>
               </motion.h1>
               <motion.p
                 animate={{ y: 0, opacity: 1 }}
@@ -56,7 +56,7 @@ export default function ProjectsPage() {
                 {t.projects.subtitle}
               </motion.p>
             </div>
-            <div className="relative flex items-center justify-center overflow-hidden p-8 md:p-16">
+            <div className="hero-art relative flex items-center justify-center overflow-hidden p-8 md:p-16">
               <PixelMosaic
                 cell={28}
                 cols={12}
@@ -82,12 +82,12 @@ export default function ProjectsPage() {
                 >
                   <article className="group flex h-full flex-col p-6 transition-colors duration-500 hover:bg-hover md:p-8">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="mr-2 font-mono text-xs text-fg/40">
+                      <span className="mr-2 font-mono text-xs text-fg-muted">
                         {project.year}
                       </span>
                       {project.stack?.map((tech) => (
                         <span
-                          className="border border-fg/20 px-2 py-1 font-mono text-[10px] tracking-[0.15em] text-fg-muted uppercase"
+                          className="border border-fg/20 px-2 py-1 font-mono text-xs tracking-wider text-fg-muted uppercase"
                           key={tech}
                         >
                           {tech}

@@ -439,7 +439,7 @@ function Mindmap({ lang }: { lang: Lang }) {
 
 function Eyebrow({ children }: { children: string }) {
   return (
-    <span className="font-mono text-[10px] tracking-[0.25em] text-fg-muted uppercase">
+    <span className="font-mono text-xs tracking-[0.14em] text-fg-muted uppercase">
       {children}
     </span>
   );
@@ -472,7 +472,7 @@ export default function AboutPage() {
               >
                 {t.about.title1}
                 <br />
-                <span className="text-fg/40">{t.about.title2}</span>
+                <span className="text-fg/60">{t.about.title2}</span>
               </motion.h1>
               <motion.p
                 animate={{ y: 0, opacity: 1 }}
@@ -483,7 +483,7 @@ export default function AboutPage() {
                 {t.about.subtitle}
               </motion.p>
             </div>
-            <div className="relative flex items-center justify-center overflow-hidden p-8 md:p-16">
+            <div className="hero-art relative flex items-center justify-center overflow-hidden p-8 md:p-16">
               <PixelMosaic
                 cell={28}
                 cols={12}
@@ -616,9 +616,8 @@ export default function AboutPage() {
                 <div className="mt-12 flex flex-wrap gap-4">
                   <a
                     className="group inline-flex items-center gap-3 border border-fg/20 px-6 py-3 text-sm font-medium text-fg transition-colors duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-fg hover:text-bg"
-                    href="https://mycv.clementviellard.com"
-                    rel="noopener noreferrer"
-                    target="_blank"
+                    href="/cv.pdf"
+                    download="Clement_Viellard_CV.pdf"
                   >
                     {t.about.cvCta}
                     <span className="transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:translate-y-1">

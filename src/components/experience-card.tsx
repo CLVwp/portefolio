@@ -18,29 +18,26 @@ export interface Experience {
 
 /**
  * Shared experience card: brand logo + period, role, short description,
- * and a details zone that expands on hover (grid-rows 0fr → 1fr).
+ * and details that expand on click or keyboard activation.
  * Used on both the homepage and the about page.
  */
 export function ExperienceCard({ exp }: { exp: Experience }) {
   const { lang } = useLang();
-  // Touch devices have no hover: tap toggles the details zone instead.
   const [open, setOpen] = useState(false);
-  const toggleIfTouch = () => {
-    if (!window.matchMedia("(hover: hover)").matches) setOpen((o) => !o);
-  };
 
   return (
     <button
       className="group flex h-full w-full flex-col p-6 text-left transition-colors duration-500 hover:bg-hover md:p-8"
-      onClick={toggleIfTouch}
+      aria-expanded={open}
+      onClick={() => setOpen(!open)}
       type="button"
     >
-      <div className="flex items-center justify-between">
+      <div className="flex w-full flex-wrap items-center justify-between gap-2">
         <CompanyLogo
           company={exp.logo}
           className="text-fg/80 transition-colors group-hover:text-fg"
         />
-        <span className="font-mono text-[10px] tracking-[0.2em] text-fg/40">
+        <span className="font-mono text-xs tracking-wider text-fg-muted">
           {exp.period}
           {exp.duration ? ` · ${exp.duration[lang]}` : ""}
         </span>
@@ -49,14 +46,17 @@ export function ExperienceCard({ exp }: { exp: Experience }) {
         <h3 className="text-xl font-medium tracking-tight md:text-2xl">
           {exp.name}
         </h3>
-        <p className="mt-1 font-mono text-xs text-violet-600/90">
+        <p className="mt-1 font-mono text-xs text-violet-800">
           {exp.role[lang]}
         </p>
         <p className="mt-3 text-sm text-fg-muted">{exp.desc[lang]}</p>
       </div>
-      {/* Hover-expand zone (desktop) / tap-toggle zone (touch) */}
+      <span className="mt-4 text-sm font-medium">
+        {open ? "−" : "+"} {lang === "fr" ? "Détails" : "Details"}
+      </span>
       <div
-        className={`grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:grid-rows-[1fr] ${open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+        aria-hidden={!open}
+        className={`grid transition-[grid-template-rows] duration-300 motion-reduce:transition-none ${open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
       >
         <div className="overflow-hidden">
           <p className="mt-4 whitespace-pre-line border-t border-hairline pt-4 text-sm leading-relaxed text-fg/60">

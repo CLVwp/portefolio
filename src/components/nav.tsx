@@ -29,9 +29,9 @@ export function Nav() {
         className="sticky top-0 z-40 border-b border-hairline bg-bg"
         transition={{ duration: 0.5, ease: EASE }}
       >
-        <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto_1fr] items-stretch">
+        <div className="mx-auto grid max-w-6xl grid-cols-[1fr_auto] items-stretch lg:grid-cols-[1fr_auto_1fr]">
           <Link
-            className="flex items-stretch border-r border-hairline"
+            className="flex items-stretch border-hairline lg:border-r"
             href="https://mycv.clementviellard.com"
             target="_blank"
             rel="noreferrer"
@@ -44,7 +44,7 @@ export function Nav() {
 
           {/* Two equal halves around the container axis: the middle border
               continues the pages' central hairline (50% of max-w-6xl) exactly. */}
-          <nav className="hidden items-stretch md:grid md:grid-cols-2">
+          <nav className="hidden items-stretch lg:grid lg:grid-cols-2">
             <div className="flex items-stretch justify-end border-r border-hairline">
               {links.slice(0, 2).map((link, i) => (
                 <Link
@@ -75,7 +75,9 @@ export function Nav() {
 
           <div className="flex items-stretch justify-end">
             <button
-              aria-label="Toggle language"
+              aria-label={
+                lang === "fr" ? "Switch to English" : "Passer en français"
+              }
               className="flex items-center border-l border-hairline px-4 font-mono text-xs tracking-[0.2em] text-fg/70 uppercase transition-colors hover:bg-hover hover:text-fg"
               onClick={toggle}
               type="button"
@@ -84,7 +86,7 @@ export function Nav() {
             </button>
             <button
               aria-label={t.nav.menu}
-              className="group flex w-14 items-center justify-center border-l border-hairline bg-fg/5 transition-colors hover:bg-fg/10"
+              className="group flex w-14 items-center justify-center border-l border-hairline bg-fg/5 transition-colors hover:bg-fg/10 lg:hidden"
               onClick={() => setOpen(true)}
               type="button"
             >
@@ -101,7 +103,7 @@ export function Nav() {
         {open && (
           <motion.div
             animate={{ opacity: 1 }}
-            className="fixed inset-0 z-50 flex flex-col bg-bg"
+            className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-bg"
             exit={{ opacity: 0 }}
             initial={{ opacity: 0 }}
             transition={{ duration: 0.4, ease: EASE }}
@@ -134,7 +136,7 @@ export function Nav() {
                   }}
                 >
                   <Link
-                    className={`block px-8 py-6 text-5xl font-medium tracking-tight transition-colors hover:text-fg sm:text-6xl ${
+                    className={`block px-8 py-4 text-4xl font-medium tracking-tight transition-colors hover:text-fg sm:text-5xl ${
                       pathname === link.href ? "text-fg" : "text-fg-muted"
                     }`}
                     href={link.href}
@@ -148,7 +150,7 @@ export function Nav() {
 
             <motion.footer
               animate={{ opacity: 1 }}
-              className="px-8 py-10 font-mono text-xs tracking-[0.2em] text-fg/40 uppercase"
+              className="px-8 py-6 font-mono text-xs tracking-[0.15em] text-fg-muted uppercase"
               initial={{ opacity: 0 }}
               transition={{ delay: 0.4, duration: 0.6 }}
             >

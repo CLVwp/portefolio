@@ -3,12 +3,12 @@ import type { Project } from "./types";
 export const project: Project = {
   slug: "harness-lab",
   title: {
-    fr: "harness-lab : un harness d'agent de code en Rust",
-    en: "harness-lab: a coding agent harness in Rust",
+    fr: "Harness Lab",
+    en: "Harness Lab",
   },
   tagline: {
-    fr: "Un harness d'agent de code en Rust, pensé comme un laboratoire : boucle d'agent, outils, permissions, gestion du contexte et sessions, avec une TUI ratatui multi-onglets (sous-agents, workflows, bots planifiés, espaces de travail par projet).",
-    en: "A coding agent harness in Rust, built as a learning lab: agent loop, tools, permissions, context management and sessions, with a multi-tab ratatui TUI (sub-agents, workflows, scheduled bots, project-scoped workspaces).",
+    fr: "Un studio d’agents de code dans le terminal. Chaque session a son modèle, son historique et ses permissions. On peut déléguer une analyse à un sous-agent ou programmer une revue de code.",
+    en: "A terminal studio for coding agents. Each session has its own model, history and permissions. Delegate an analysis to a subagent or schedule a recurring code review.",
   },
   year: "2026",
   stack: ["Rust", "ratatui", "crossterm", "OpenAI-compatible"],

@@ -7,8 +7,8 @@ export const project: Project = {
     en: "vLLM on native Windows + ROCm",
   },
   tagline: {
-    fr: "Faire tourner vLLM sur Windows natif avec AMD ROCm (RDNA3). Contributeur majeur du projet upstream : vllm serve fonctionnel, noyaux natifs GPTQ/AWQ, cache KV fp8, RX 7800 XT validée à 81,9 tok/s.",
-    en: "Running vLLM on native Windows with AMD ROCm (RDNA3). Major contributor upstream: working vllm serve, native GPTQ/AWQ kernels, fp8 KV cache, RX 7800 XT validated at 81.9 tok/s.",
+    fr: "J’ai contribué au portage de vLLM sur Windows natif avec AMD ROCm : noyaux GPU GPTQ et AWQ, cache KV en FP8 et validation du serveur sur une Radeon RX 7800 XT.",
+    en: "I helped port vLLM to native Windows with AMD ROCm, working on GPTQ and AWQ GPU kernels, FP8 KV caching and server validation on a Radeon RX 7800 XT.",
   },
   year: "2026",
   stack: ["Python", "Triton", "HIP", "ROCm"],
